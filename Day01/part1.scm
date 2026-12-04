@@ -1,6 +1,6 @@
 (import (rnrs)
-		(rnrs sorting)
-		(only (srfi :1 lists) take)
+        (rnrs sorting)
+        (only (srfi :1 lists) take)
         (Day01 common))
 
 (define (vector->alist vec)
@@ -28,3 +28,4 @@
 (display (apply * (map car (take (list-sort (lambda (a b) (> (cdr a) (cdr b))) (vector->alist commonality)) 3))))
 
 (newline)
+
