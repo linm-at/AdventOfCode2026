@@ -34,4 +34,4 @@ fi
 
 PART=$2
 
-exec go run "Day${DAY}/Part${PART}/main.go"
+exec scheme --program "Day${DAY}/part${PART}.scm"
